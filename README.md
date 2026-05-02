@@ -25,6 +25,8 @@ git branch -M main
 git push -u origin main
 ```
 
+CI (`.github/workflows/ci.yml`) runs `npm run validate` on pushes and PRs to `main`/`master`.
+
 ## Install locally
 
 ### Cursor (CLI)
