@@ -1,0 +1,39 @@
+{
+  "name": "harmonic-theme",
+  "displayName": "Harmonic Theme",
+  "description": "RBO-inspired Harmonic themes for VS Code: restrained red accents, low-chroma backgrounds, tonal syntax.",
+  "version": "0.1.2",
+  "publisher": "harmonic-theme",
+  "license": "MIT",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "package": "npx --yes @vscode/vsce@latest package --no-dependencies --allow-missing-repository"
+  },
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": ["Themes"],
+  "keywords": ["theme", "dark", "light", "harmonic", "rbo"],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Harmonic Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/harmonic-dark.json"
+      },
+      {
+        "label": "Harmonic Light",
+        "uiTheme": "vs",
+        "path": "./themes/harmonic-light.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jeremy/harmonic-theme.git"
+  },
+  "homepage": "https://github.com/jeremy/harmonic-theme#readme",
+  "bugs": {
+    "url": "https://github.com/jeremy/harmonic-theme/issues"
+  }
+}
